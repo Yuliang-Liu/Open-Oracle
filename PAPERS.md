@@ -1,6 +1,6 @@
 # Open-Oracle Paper Index
 
-> Last updated: 2026-11-07. This file is a task-oriented bibliography for AI-assisted oracle bone inscription (OBI) and oracle bone script (OBS) processing. Rows are ordered by first public year within each section when a year is available. Review coverage and pending candidates are recorded in the [weekly log](maintenance/weekly/2026-11-07.md). PRs are welcome.
+> Last updated: 2026-11-13. This file is a task-oriented bibliography for AI-assisted oracle bone inscription (OBI) and oracle bone script (OBS) processing. Rows are ordered by first public year within each section when a year is available. Review coverage and pending candidates are recorded in the [weekly log](maintenance/weekly/2026-11-13.md). PRs are welcome.
 
 ## Contents
 
@@ -52,7 +52,7 @@
 | Deep Rejoining Model and Dataset of Oracle Bone Fragment Images | npj Heritage Science 2025 | Fragment-image rejoining dataset | [Paper](https://www.nature.com/articles/s40494-025-01651-9) |
 | A Multi-modal Dataset and Method for Bone-level Association Prediction in Oracle Bone Inscriptions | npj Heritage Science 2026 | Bone-level association prediction | [Paper](https://www.nature.com/articles/s40494-025-02282-w) |
 | Chronicles-OCR: A Cross-Temporal Perception Benchmark for the Evolutionary Trajectory of Chinese Characters | arXiv 2026 | Seven-script cross-temporal VLLM OCR benchmark with 2,800 images | [arXiv](https://arxiv.org/abs/2605.11960), [Code](https://github.com/VirtualLUOUCAS/Chronicles-OCR), [HF](https://huggingface.co/datasets/VirtualLUO/Chronicles-OCR) |
-| Beyond Single Character: Evaluating MLLMs for Sentence-Level Oracle Bone Inscription Understanding | arXiv 2026 | S-OBI sentence-level benchmark with semantic matching, slot extraction, and contextual reasoning | [arXiv](https://arxiv.org/abs/2606.31169) |
+| Beyond Single Character: Evaluating MLLMs for Sentence-Level Oracle Bone Inscription Understanding | ICIG 2026 (online 2026; proceedings 2027) | S-OBI sentence-level benchmark with semantic matching, slot extraction, and contextual reasoning | [Paper](https://link.springer.com/chapter/10.1007/978-981-92-7201-3_18), [arXiv](https://arxiv.org/abs/2606.31169) |
 | Structure–semantic dual-alignment benchmarking of large language model capability on ancient oracle bone inscriptions | npj Heritage Science 2026 | Structure and semantic alignment benchmark for LLMs on ancient OBI | [Paper](https://www.nature.com/articles/s40494-026-02770-7) |
 | Evidence-Grounded Oracle Bone Script Understanding: OBB Benchmark and OBS-PRTF Framework | LNCS 2026 | OBB benchmark and evidence-grounded OBS understanding framework | [Paper](https://doi.org/10.1007/978-981-92-3510-0_20) |
 | An Interpretable Parametric Representation and Open Dataset for Oracle Bone Script: Adaptive Arc Segmentation and SVG Resource | npj Heritage Science 2026 | Parametric OBS dataset, adaptive arc segmentation, and SVG resources | [Paper](https://doi.org/10.1038/s40494-026-02995-6), [Preprint](https://doi.org/10.21203/rs.3.rs-10028068/v1) |
@@ -194,6 +194,7 @@
 | An Open Benchmark for Oracle Bone Rubbing Image Retrieval | npj Heritage Science 2025 | Rubbing-image retrieval benchmark | [Paper](https://www.nature.com/articles/s40494-025-01859-9) |
 | FSMHNet: A Frequency-Aware and Stroke-Enhanced Multiscale Hash Network for Oracle Image Retrieval | ICONIP 2026 | Hash-based oracle image retrieval | [Paper](https://link.springer.com/chapter/10.1007/978-981-95-4097-6_8) |
 | A Deep Learning Method for Image-based Retrieval of Oracle Bone Inscriptions Literature | npj Heritage Science 2026 | Literature retrieval from images | [Paper](https://www.nature.com/articles/s40494-026-02573-w) |
+| SPEAR: Stroke-Prior Encoding and Aggregation for Oracle Bone Inscription Image Retrieval | ADMA 2026 (online 2026; proceedings 2027) | Learnable Gabor stroke priors and guided semantic aggregation for OBI image retrieval on OBC306 and Oracle-241 | [Paper](https://link.springer.com/chapter/10.1007/978-981-92-7738-4_25) |
 | Relational graphic structure supports diachronic retrieval of wholly unseen ancient Chinese character identities | npj Heritage Science 2026 (advance online; final version pending) | Whole-identity retrieval across four script stages using structural descriptors; supports expert analysis, not automated decipherment | [Paper](https://www.nature.com/articles/s40494-026-03044-y), [Analysis supplement](https://media.springernature.com/original/springer-static/esm/art%3A10.1038%2Fs40494-026-03044-y/MediaObjects/40494_2026_3044_MOESM2_ESM.zip) |
 
 ## Rejoining and Association
