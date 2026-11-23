@@ -1,6 +1,6 @@
 # Open-Oracle Paper Index
 
-> Last updated: 2026-11-13. This file is a task-oriented bibliography for AI-assisted oracle bone inscription (OBI) and oracle bone script (OBS) processing. Rows are ordered by first public year within each section when a year is available. Review coverage and pending candidates are recorded in the [weekly log](maintenance/weekly/2026-11-13.md). PRs are welcome.
+> Last updated: 2026-11-23. This file is a task-oriented bibliography for AI-assisted oracle bone inscription (OBI) and oracle bone script (OBS) processing. Rows are ordered by first public year within each section when a year is available. Review coverage and pending candidates are recorded in the [weekly log](maintenance/weekly/2026-11-23.md). PRs are welcome.
 
 ## Contents
 
@@ -59,6 +59,8 @@
 | Beyond aggregate metrics: diagnosing the long-tailed failure of oracle bone character detection and recognition | Discover Artificial Intelligence 2026 | Frequency-stratified evaluation and FAR-YOLO on existing OBIMD; implementation not publicly released | [Paper](https://link.springer.com/article/10.1007/s44163-026-02210-2), [Preprint](https://doi.org/10.21203/rs.3.rs-10039997/v1) |
 | JieZi: A Large-Scale Expert-Audited Dataset and Benchmark for Ancient Chinese Character Exegesis | ACM MM 2026 Dataset Track Oral (accepted; proceedings pending) | 500K+ VQA pairs and an expert-audited multi-script exegesis benchmark including OBI | [Program](https://2026.acmmm.org/site/technical-programme.html), [arXiv](https://arxiv.org/abs/2608.11741), [Eval code](https://github.com/Ran00w/JieZi), [Data (CC BY-NC-ND)](https://huggingface.co/datasets/Ran0/JieZi) |
 | Ancient-Bench: A Comprehensive Multi-millennial, Multi-medium, and Multi-script Benchmark for Ancient Chinese Artifact Text Recognition | Findings of EMNLP 2026 | 2,700 artifact images across 9 media and 7 scripts, including 300 oracle-bone images; standardized transcription and OCR evaluation | [Paper](https://aclanthology.org/2026.findings-emnlp.1758/), [arXiv](https://arxiv.org/abs/2608.27169), [Eval code](https://github.com/SCUT-DLVCLab/Ancient_Bench), [Data (academic use)](https://huggingface.co/datasets/hiuyi/Ancient-Bench) |
+| OracleMind: Cross-artifact five-candidate oracle-bone glyph retrieval benchmark | Zenodo dataset 2026 | 2,887 training and 1,212 validation episodes derived from OBIMD, split by record and target class | [Data (CC BY 4.0)](https://zenodo.org/records/24331801) |
+| OracleMind: Held-out oracle-bone reading prediction with masked inscription context | Zenodo dataset 2026 | 97 training and 84 validation examples derived from OBIMD, with masked context and documented target readings | [Data (CC BY 4.0)](https://zenodo.org/records/24335496) |
 
 ## Decipherment and Interpretation
 
@@ -145,6 +147,8 @@
 | ROOTS: Recognizing Oracle Bone Inscriptions via an Organized Tree Structure | npj Heritage Science 2026 | Organized tree structure for recognition | [Paper](https://doi.org/10.1038/s40494-026-02989-4), [Preprint](https://doi.org/10.21203/rs.3.rs-9733608/v1) |
 | Can Neural Networks Learn Visual Correspondence Between Pictographic Oracle Bone Scripts and Object Images? | Expert Systems with Applications, online 2026 (issue 2027) | Category-level visual correspondence between pictographic oracle scripts and object images | [Paper](https://doi.org/10.1016/j.eswa.2026.134178), [Preprint (earlier title)](https://doi.org/10.2139/ssrn.6271072) |
 | Detecting Unknown and Classifying Known Oracle Bone Characters via Novel Data Augmentation | npj Heritage Science 2026 | Open-world recognition with OOD detection | [Paper](https://www.nature.com/articles/s40494-026-02678-2) |
+| Recognizing ancient Chinese handwriting of limited samples and tiny variations by data augmentation and contrastive learning | Multimedia Systems 2026 | Few-shot recognition on CCED and Oracle-241 using augmentation, contrastive learning, and local and global features | [Paper](https://link.springer.com/article/10.1007/s00530-026-02799-5) |
+| Target-source exposure improves oracle bone character recognition under matched training budgets | OSF manuscript 2026 | Tests how replacing training examples with target-source examples changes closed-set recognition on HUST-OBC and EVOBC at a fixed training budget | [Revised manuscript and materials](https://osf.io/4x7gq/) |
 
 ## Detection and Segmentation
 
@@ -232,6 +236,7 @@
 | Restoration of Oracle Bone Inscriptions Using a Fast Residual Shrinkage Denoising Network with Fractal Gradient | npj Heritage Science 2026 | Fast residual shrinkage denoising | [Paper](https://www.nature.com/articles/s40494-026-02361-6) |
 | MSR-Net: a Multi-scale Skeleton Restoration Network for Oracle Bone Inscription Rubbing Denoising | npj Heritage Science 2026 | Multi-scale skeleton restoration for OBI rubbing denoising | [Paper](https://www.nature.com/articles/s40494-026-02719-w) |
 | Denoising of Oracle Bone Rubbing Images via a Residual Network Based on Base-Residual Decomposition | npj Heritage Science 2026 | Base-residual decomposition and residual learning for rubbing-image denoising | [Paper](https://doi.org/10.1038/s40494-026-02970-1) |
+| Topology-Guided Diffusion Model for Ancient Chinese Character Glyph Restoration | ICIG 2026 (online 2026; proceedings 2027) | Completes stroke skeletons to guide diffusion restoration of single-character images on OBI and ARMCD | [Paper](https://link.springer.com/chapter/10.1007/978-981-92-7198-6_46) |
 
 ## Broader Ancient Script and Character Evolution
 
