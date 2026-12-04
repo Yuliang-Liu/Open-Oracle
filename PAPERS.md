@@ -1,6 +1,6 @@
 # Open-Oracle Paper Index
 
-> Last updated: 2026-11-23. This file is a task-oriented bibliography for AI-assisted oracle bone inscription (OBI) and oracle bone script (OBS) processing. Rows are ordered by first public year within each section when a year is available. Review coverage and pending candidates are recorded in the [weekly log](maintenance/weekly/2026-11-23.md). PRs are welcome.
+> Last updated: 2026-12-04. This file is a task-oriented bibliography for AI-assisted oracle bone inscription (OBI) and oracle bone script (OBS) processing. Rows are ordered by first public year within each section when a year is available. Review coverage and pending candidates are recorded in the [weekly log](maintenance/weekly/2026-12-04.md). PRs are welcome.
 
 ## Contents
 
@@ -29,6 +29,8 @@
 | Oracle Bone Inscriptions Information Processing: A Comprehensive Survey | npj Heritage Science 2026 | Task-centric OBI information-processing survey | [Paper](https://www.nature.com/articles/s40494-026-02511-w), [Repo](https://github.com/OBI-Future/OBI-Survey) |
 | Towards Computational Chinese Paleography | arXiv 2026 | Position paper on computational paleography | [arXiv](https://arxiv.org/abs/2601.06753) |
 | A Review of Artificial Intelligence Techniques in Oracle Bone Inscriptions | Journal on Computing and Cultural Heritage 2026 | Review of AI methods for oracle bone inscriptions | [Paper](https://doi.org/10.1145/3837082) |
+| Oracle Claim Knowledge Model (OCKM): R6.1 Baseline and R6.1.1 Reproducibility Addendum | Zenodo dataset 2026 | Records competing interpretations, sources and relations for 67 claims across two oracle-bone case studies | [Data and graph queries (CC BY 4.0)](https://zenodo.org/records/24433178) |
+| Untranscribed Is Not Undeciphered: An Audit of "Unknown" Characters in an Oracle-Bone Inscription Dataset, and Context Roles for 21 Untranscribed Graphs | Zenodo preprint 2026 | Audits transcription metadata in OBIMD and documents contextual roles and uncertainty for 21 untranscribed glyphs | [Preprint and role table](https://zenodo.org/records/24754491) |
 
 ## Datasets and Benchmarks
 
@@ -61,6 +63,7 @@
 | Ancient-Bench: A Comprehensive Multi-millennial, Multi-medium, and Multi-script Benchmark for Ancient Chinese Artifact Text Recognition | Findings of EMNLP 2026 | 2,700 artifact images across 9 media and 7 scripts, including 300 oracle-bone images; standardized transcription and OCR evaluation | [Paper](https://aclanthology.org/2026.findings-emnlp.1758/), [arXiv](https://arxiv.org/abs/2608.27169), [Eval code](https://github.com/SCUT-DLVCLab/Ancient_Bench), [Data (academic use)](https://huggingface.co/datasets/hiuyi/Ancient-Bench) |
 | OracleMind: Cross-artifact five-candidate oracle-bone glyph retrieval benchmark | Zenodo dataset 2026 | 2,887 training and 1,212 validation episodes derived from OBIMD, split by record and target class | [Data (CC BY 4.0)](https://zenodo.org/records/24331801) |
 | OracleMind: Held-out oracle-bone reading prediction with masked inscription context | Zenodo dataset 2026 | 97 training and 84 validation examples derived from OBIMD, with masked context and documented target readings | [Data (CC BY 4.0)](https://zenodo.org/records/24335496) |
+| A Dataset for Classification of Ancient Chinese Ideographs from Four Historical Periods | Scientific Data 2026 (advance online) | OBWX provides 74,047 glyph images across 6,650 categories, from oracle bone and bronze inscriptions to Warring States and small seal scripts | [Paper](https://www.nature.com/articles/s41597-026-08702-1), [Data (CC BY 4.0)](https://zenodo.org/records/20037584), [Code](https://github.com/yangzixu-000/OBWX) |
 
 ## Decipherment and Interpretation
 
@@ -75,7 +78,7 @@
 | OracleFusion: Assisting the Decipherment of Oracle Bone Script with Structurally Constrained Semantic Typography | ICCV 2025 | Structurally constrained semantic typography for decipherment | [Paper](https://openaccess.thecvf.com/content/ICCV2025/html/Li_OracleFusion_Assisting_the_Decipherment_of_Oracle_Bone_Script_with_Structurally_ICCV_2025_paper.html), [Code](https://github.com/lcs0215/OracleFusion) |
 | Interpretable Oracle Bone Script Decipherment via Progressive Glyph Analysis with LVLMs | Findings of EMNLP 2026 | Interpretable LVLM decipherment with PD-OBS | [Paper](https://aclanthology.org/2026.findings-emnlp.1535/), [arXiv](https://arxiv.org/abs/2508.10113), [Repo (training code pending)](https://github.com/PKXX1943/PD-OBS) |
 | AlphaOracle: Oracle Bone Script Decipherment via Human-Workflow-Inspired Deep Learning | The Innovation 2026 | Human-workflow-inspired decipherment framework | [Paper](https://www.sciencedirect.com/science/article/pii/S2666675826002092), [arXiv](https://arxiv.org/abs/2607.17849), [Code](https://github.com/Yuliang-Liu/AlphaOracle) |
-| FROD: Feature Matching Residual Denoising Oracle Bone Decipher | ICONIP 2026 (accepted; proceedings pending) | Feature matching, residual denoising diffusion, and font refinement for oracle-to-modern character translation | [Program](https://iconip2026.org/program-detail?day=wed&lens=paper:P180&open=2N), [arXiv](https://arxiv.org/abs/2609.17227) |
+| FROD: Feature Matching Residual Denoising Oracle Bone Decipher | ICONIP 2026 (online 2026, proceedings 2027) | Feature matching, residual denoising diffusion, and font refinement for oracle-to-modern character translation | [Paper](https://link.springer.com/chapter/10.1007/978-981-92-8116-9_17), [Program](https://iconip2026.org/program-detail?day=wed&lens=paper:P180&open=2N), [arXiv](https://arxiv.org/abs/2609.17227) |
 | Decoding Ancient Oracle Bone Script via Generative Dictionary Retrieval | arXiv 2026 | Generative dictionary retrieval | [arXiv](https://arxiv.org/abs/2604.09668) |
 | Decipherment of Oracle Bone Inscription via Component Deconstruction and Alignment | ICDAR 2026 | Component deconstruction and alignment for decipherment | [Paper](https://doi.org/10.1007/978-3-032-36023-6_28) |
 | Evolution-Guided Diffusion for Oracle Bone Script Decipherment | ICDAR 2026 | Evolution-guided diffusion for decipherment | [Paper](https://doi.org/10.1007/978-3-032-36023-6_39) |
@@ -93,8 +96,8 @@
 | OracleAgent: A Multimodal Reasoning Agent for Oracle Bone Script Research | arXiv 2025 | Agentic workflow for OBS research | [arXiv](https://arxiv.org/abs/2510.26114), [Code](https://github.com/lcs0215/OralceAgent) |
 | Specializing Large Models for Oracle Bone Script Interpretation via Component-Grounded Multimodal Knowledge Augmentation | ACL 2026 Long Paper | Component-grounded multimodal RAG with OB-Radix | [Paper](https://aclanthology.org/2026.acl-long.1626/), [arXiv](https://arxiv.org/abs/2604.06711), [OpenReview](https://openreview.net/forum?id=hCVGAnQ7eE) |
 | Construction of multimodal oracle bone semantic reasoning and knowledge graphs in archaeology under artificial intelligence technology | Scientific Reports 2026 | Multimodal image-text alignment, entity/relation extraction, and traceable oracle-bone knowledge graphs | [Paper](https://doi.org/10.1038/s41598-026-71440-2) |
-| OracleAnalyser: Analysing Implicit Semantics of Oracle Bone Scripts through MLLMs with Post-training | arXiv 2026 | Post-trained MLLM framework with reasoning and preference datasets for oracle-bone analysis | [arXiv](https://arxiv.org/abs/2606.25906) |
-| Explainable Oracle Bone Script Recognition via Multimodal Pictographic Reasoning | AAAI 2026 | Explainable MLLM recognition and interpretation | [Paper](https://ojs.aaai.org/index.php/AAAI/article/view/41296) |
+| OracleAnalyser: Analysing Implicit Semantics of Oracle Bone Scripts through MLLMs with Post-training | ICME 2026 | Post-trained MLLM framework with reasoning and preference datasets for oracle-bone analysis | [Paper](https://ieeexplore.ieee.org/abstract/document/11790831), [arXiv](https://arxiv.org/abs/2606.25906) |
+| Explainable Oracle Bone Script Recognition via Multimodal Pictographic Reasoning | AAAI 2026 | Explainable MLLM recognition and interpretation | [Paper](https://ojs.aaai.org/index.php/AAAI/article/view/41296), [arXiv](https://arxiv.org/abs/2612.01735) |
 
 ## Recognition and Classification
 
@@ -184,6 +187,7 @@
 | SGD-Det: Structure-guided Oracle Character Detection in Degraded Rubbing Images | Multimedia Systems 2026 | Structure-guided detection in degraded rubbing images | [Paper](https://doi.org/10.1007/s00530-026-02466-9) |
 | Ancient Oracle Bone Inscription Detection and Translation Based on Depthwise-Conv Dual-Cascade Attention YOLOv12 | Array 2026 | YOLOv12-based oracle bone inscription detection and translation | [Paper](https://doi.org/10.1016/j.array.2026.101009) |
 | A fine-grained bidirectional multi-scale network for extreme-aspect-ratio bamboo slip character detection | Discover Artificial Intelligence 2026 | FBMS-YOLO; bamboo-slip detection with validation-set evaluation on OBI after retraining | [Paper](https://link.springer.com/article/10.1007/s44163-026-01976-9) |
+| FADWConv: Frequency-Aware Dual-Gated Wavelet Convolution for Oracle Bone Inscription Detection | Research Square preprint 2026 | Uses gated wavelet subbands to detect character boxes in OBCD and OBIMD rubbings | [Preprint](https://www.researchsquare.com/article/rs-11845212/v1), [Code](https://github.com/wuliang1128/FADWConv) |
 
 ## Retrieval and Matching
 
@@ -250,6 +254,7 @@
 | Enhancing Multimodal Large Language Models for Ancient Chinese Character Evolution Analysis via Glyph-Driven Fine-Tuning | ACL 2026 Long Paper | Glyph-driven MLLM fine-tuning | [Paper](https://aclanthology.org/2026.acl-long.1043/), [arXiv](https://arxiv.org/abs/2604.11299) |
 | From Edges to Meaning: Semantic Line Sketches as a Cognitive Scaffold for Ancient Pictograph Invention | arXiv 2026 | Cognitive scaffold for pictograph invention | [arXiv](https://arxiv.org/abs/2604.12865) |
 | Chronicles-OCR: A Cross-Temporal Perception Benchmark for the Evolutionary Trajectory of Chinese Characters | arXiv 2026 | Cross-temporal VLLM OCR benchmark across seven Chinese scripts | [arXiv](https://arxiv.org/abs/2605.11960), [Code](https://github.com/VirtualLUOUCAS/Chronicles-OCR), [HF](https://huggingface.co/datasets/VirtualLUO/Chronicles-OCR) |
+| Computational heritage of ancient chinese bamboo and wooden slips from preservation to intelligent interpretation | npj Heritage Science 2026 (advance online) | Reviews character recognition, fragment rejoining and text reconstruction for bamboo and wooden slips, including how to track the source of restored readings | [Paper](https://www.nature.com/articles/s40494-026-03125-y) |
 
 ---
 
