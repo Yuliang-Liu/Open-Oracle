@@ -1,6 +1,6 @@
 # Open-Oracle Paper Index
 
-> Last updated: 2026-12-04. This file is a task-oriented bibliography for AI-assisted oracle bone inscription (OBI) and oracle bone script (OBS) processing. Rows are ordered by first public year within each section when a year is available. Review coverage and pending candidates are recorded in the [weekly log](maintenance/weekly/2026-12-04.md). PRs are welcome.
+> Last updated: 2026-12-11. This file is a task-oriented bibliography for AI-assisted oracle bone inscription (OBI) and oracle bone script (OBS) processing. Rows are ordered by first public year within each section when a year is available. Review coverage and pending candidates are recorded in the [weekly log](maintenance/weekly/2026-12-11.md). PRs are welcome.
 
 ## Contents
 
@@ -98,6 +98,7 @@
 | Construction of multimodal oracle bone semantic reasoning and knowledge graphs in archaeology under artificial intelligence technology | Scientific Reports 2026 | Multimodal image-text alignment, entity/relation extraction, and traceable oracle-bone knowledge graphs | [Paper](https://doi.org/10.1038/s41598-026-71440-2) |
 | OracleAnalyser: Analysing Implicit Semantics of Oracle Bone Scripts through MLLMs with Post-training | ICME 2026 | Post-trained MLLM framework with reasoning and preference datasets for oracle-bone analysis | [Paper](https://ieeexplore.ieee.org/abstract/document/11790831), [arXiv](https://arxiv.org/abs/2606.25906) |
 | Explainable Oracle Bone Script Recognition via Multimodal Pictographic Reasoning | AAAI 2026 | Explainable MLLM recognition and interpretation | [Paper](https://ojs.aaai.org/index.php/AAAI/article/view/41296), [arXiv](https://arxiv.org/abs/2612.01735) |
+| Advancing Multimodal Large Language Models for Oracle Bone Inscription Interpretation via Grounded Chain-of-Thought | arXiv 2026 (AAAI 2027 acceptance reported by authors) | OBIVR uses character boxes and reading order to interpret rubbing images. OBI-GCoT annotates 17,491 rubbings. | [arXiv](https://arxiv.org/abs/2612.07018), [Project (release pending)](https://github.com/OBI-Future/OBI-GCoT) |
 
 ## Recognition and Classification
 
@@ -255,6 +256,8 @@
 | From Edges to Meaning: Semantic Line Sketches as a Cognitive Scaffold for Ancient Pictograph Invention | arXiv 2026 | Cognitive scaffold for pictograph invention | [arXiv](https://arxiv.org/abs/2604.12865) |
 | Chronicles-OCR: A Cross-Temporal Perception Benchmark for the Evolutionary Trajectory of Chinese Characters | arXiv 2026 | Cross-temporal VLLM OCR benchmark across seven Chinese scripts | [arXiv](https://arxiv.org/abs/2605.11960), [Code](https://github.com/VirtualLUOUCAS/Chronicles-OCR), [HF](https://huggingface.co/datasets/VirtualLUO/Chronicles-OCR) |
 | Computational heritage of ancient chinese bamboo and wooden slips from preservation to intelligent interpretation | npj Heritage Science 2026 (advance online) | Reviews character recognition, fragment rejoining and text reconstruction for bamboo and wooden slips, including how to track the source of restored readings | [Paper](https://www.nature.com/articles/s40494-026-03125-y) |
+| Does Glyph Form Date Chinese Bronze Inscriptions? Controlling for Lexicon and Medium | arXiv 2026 | Tests whether bronze glyph images improve vessel dating after controlling for character identity, image proportions and rubbing versus tracing | [arXiv](https://arxiv.org/abs/2612.09105) |
+| Reference-guided restoration of Qin-dynasty bamboo-slip characters using a dual-encoder U-Net | npj Heritage Science 2026 (advance online) | Restores damaged Qin bamboo-slip characters using a reference of the same character and expert-drawn reconstruction targets | [Paper](https://www.nature.com/articles/s40494-026-03158-3), [Split manifests](https://static-content.springer.com/esm/art%3A10.1038%2Fs40494-026-03158-3/MediaObjects/40494_2026_3158_MOESM1_ESM.pdf) |
 
 ---
 

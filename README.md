@@ -11,7 +11,7 @@ With the support of big data and AI, oracle bone script research has entered a n
 <h5 align="center">Please give us a star ⭐ for the latest updates.</h5>
 
 <p align="center">
-  <b>Last updated:</b> <a href="maintenance/weekly/2026-12-04.md">2026-12-04</a><br>
+  <b>Last updated:</b> <a href="maintenance/weekly/2026-12-11.md">2026-12-11</a><br>
   <a href="PAPERS.md"><b>Comprehensive paper index</b></a>
 </p>
 
@@ -33,6 +33,7 @@ This section lists representative recent oracle bone inscription work from all g
 
 | Year | Project or Paper | Venue and Status | Category | Links |
 | :---: | :--- | :---: | :--- | :--- |
+| 2026 | **OBI-GCoT and OBIVR** | arXiv 2026 (AAAI 2027 acceptance reported by authors) | Grounded reasoning for inscription interpretation | [arXiv](https://arxiv.org/abs/2612.07018), [Project (release pending)](https://github.com/OBI-Future/OBI-GCoT) |
 | 2026 | **FADWConv** | Research Square preprint 2026 | Character detection on oracle bone rubbings | [Preprint](https://www.researchsquare.com/article/rs-11845212/v1), [Code](https://github.com/wuliang1128/FADWConv) |
 | 2026 | **Recognizing ancient Chinese handwriting of limited samples and tiny variations by data augmentation and contrastive learning** | Multimedia Systems 2026 | Few-shot recognition on CCED and Oracle-241 | [Paper](https://link.springer.com/article/10.1007/s00530-026-02799-5) |
 | 2026 | **Topology-Guided Diffusion Model for Ancient Chinese Character Glyph Restoration** | ICIG 2026 (online 2026; proceedings 2027) | Single-character rubbing restoration | [Paper](https://link.springer.com/chapter/10.1007/978-981-92-7198-6_46) |
