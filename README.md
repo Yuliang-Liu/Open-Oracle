@@ -144,6 +144,7 @@ This README highlights representative works. For a broader task-oriented bibliog
 | Multi-function Chinese Character Database | [Database](https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/) |
 | Chinese Etymology | [Website](https://hanziyuan.net) |
 | Omniglot: Oracle Bone Script | [Website](https://www.omniglot.com/chinese/jiaguwen.htm) |
+| HANING 甲骨文资料库 (HANING Oracle Archive & MCP) | [Website](https://oracle.haning.me/) · [GitHub / MCP](https://github.com/Oxforce/haning-oracle-mcp) |
 
 ### Museum Collections
 
