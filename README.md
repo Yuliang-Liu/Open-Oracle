@@ -11,7 +11,7 @@ With the support of big data and AI, oracle bone script research has entered a n
 <h5 align="center">Please give us a star ⭐ for the latest updates.</h5>
 
 <p align="center">
-  <b>Last updated:</b> <a href="maintenance/weekly/2026-12-18.md">2026-12-18</a><br>
+  <b>Last updated:</b> 2026-12-18<br>
   <a href="PAPERS.md"><b>Comprehensive paper index</b></a>
 </p>
 
@@ -303,8 +303,6 @@ HUST-OBC is a large-scale open dataset for oracle bone character recognition and
 
 
 ## Contributing
-
-Maintainers: see the [weekly maintenance workflow](MAINTENANCE.md) (中文) for literature updates and tracking acceptance/publication of older arXiv papers.
 
 We welcome pull requests and issues. For new papers and resources, please include:
 
