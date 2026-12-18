@@ -35,6 +35,7 @@ This section lists representative recent oracle bone inscription work from all g
 | :---: | :--- | :---: | :--- | :--- |
 | 2026 | **Evidence-grounded computational decipherment of undeciphered oracle bone characters with a training-free multi-evidence framework** | npj Heritage Science 2026 (advance online) | Ranks candidate readings for expert review | [Paper](https://www.nature.com/articles/s40494-026-03164-5) |
 | 2026 | **OBI-GCoT and OBIVR** | arXiv 2026 (AAAI 2027 acceptance reported by authors) | Grounded reasoning for inscription interpretation | [arXiv](https://arxiv.org/abs/2612.07018), [Project (release pending)](https://github.com/OBI-Future/OBI-GCoT) |
+| 2026 | **OBD-Finder** | EMNLP 2026 System Demonstrations | Duplicate detection in oracle bone collections | [Paper](https://aclanthology.org/2026.emnlp-demos.23/), [Code](https://github.com/cszhangLMU/OBD-Finder) |
 | 2026 | **FADWConv** | Research Square preprint 2026 | Character detection on oracle bone rubbings | [Preprint](https://www.researchsquare.com/article/rs-11845212/v1), [Code](https://github.com/wuliang1128/FADWConv) |
 | 2026 | **Recognizing ancient Chinese handwriting of limited samples and tiny variations by data augmentation and contrastive learning** | Multimedia Systems 2026 | Few-shot recognition on CCED and Oracle-241 | [Paper](https://link.springer.com/article/10.1007/s00530-026-02799-5) |
 | 2026 | **Topology-Guided Diffusion Model for Ancient Chinese Character Glyph Restoration** | ICIG 2026 (online 2026; proceedings 2027) | Single-character rubbing restoration | [Paper](https://link.springer.com/chapter/10.1007/978-981-92-7198-6_46) |
@@ -68,14 +69,14 @@ This section lists representative recent oracle bone inscription work from all g
 | 2026 | **OBIMD: A Multi-modal Dataset for Contextual Interpretation of Oracle Bone Inscriptions** | Scientific Data 2026 | Multimodal dataset | [Paper](https://www.nature.com/articles/s41597-026-06967-0), [arXiv](https://arxiv.org/abs/2407.03900), [Code](https://github.com/libang1991/OBIMD), [HF](https://huggingface.co/datasets/KLOBIP/OBIMD) |
 | 2026 | **PictOBI-20k** | ICASSP 2026 | Visual decipherment benchmark | [IEEE](https://ieeexplore.ieee.org/document/11462601), [arXiv](https://arxiv.org/abs/2509.05773), [Code](https://github.com/OBI-Future/PictOBI-20k) |
 | 2026 | **Chronicles-OCR** | arXiv 2026 | Cross-temporal OCR benchmark | [arXiv](https://arxiv.org/abs/2605.11960), [Code](https://github.com/VirtualLUOUCAS/Chronicles-OCR), [HF](https://huggingface.co/datasets/VirtualLUO/Chronicles-OCR), [ScienceDB record](https://doi.org/10.57760/sciencedb.01dyz) |
-| 2026 | **Beyond Single Character: Evaluating MLLMs for Sentence-Level Oracle Bone Inscription Understanding** | ICIG 2026 (online 2026; proceedings 2027) | Sentence-level OBI benchmark | [Paper](https://link.springer.com/chapter/10.1007/978-981-92-7201-3_18), [arXiv](https://arxiv.org/abs/2606.31169) |
+| 2026 | **Beyond Single Character: Evaluating MLLMs for Sentence-Level Oracle Bone Inscription Understanding** | ICIG 2026 (online 2026; proceedings 2027) | Sentence-level OBI benchmark | [Paper](https://link.springer.com/chapter/10.1007/978-981-92-7201-3_18), [arXiv](https://arxiv.org/abs/2606.31169), [Eval code](https://github.com/OBI-Future/S-OBI), [Data v1.0.0](https://github.com/OBI-Future/S-OBI/releases/tag/v1.0.0) |
 | 2026 | **Enhancing Oracle Bone Inscription Recognition via Multi-Scale Layer Attention** | Information Sciences (online 2026; issue 2027) | Recognition | [Paper](https://doi.org/10.1016/j.ins.2026.124083), [arXiv](https://arxiv.org/abs/2607.00057) |
 | 2026 | **OracleAnalyser** | ICME 2026 | MLLM-based oracle-bone analysis | [Paper](https://ieeexplore.ieee.org/abstract/document/11790831), [arXiv](https://arxiv.org/abs/2606.25906) |
 | 2026 | **Oracle bone inscription detection model with frequency-domain attention fusion and multi-scale optimization** | npj Heritage Science 2026 | Detection | [Paper](https://www.nature.com/articles/s40494-026-02751-w) |
 | 2026 | **Explainable Oracle Bone Script Recognition via Multimodal Pictographic Reasoning** | AAAI 2026 | Explainable recognition | [Paper](https://ojs.aaai.org/index.php/AAAI/article/view/41296), [arXiv](https://arxiv.org/abs/2612.01735) |
 | 2026 | **OracleDet** | npj Heritage Science 2026 | Complex-scene OBI detection | [Paper](https://www.nature.com/articles/s40494-026-02621-5), [Code](https://github.com/ZCDMW/OracleDet) |
 | 2026 | **OBI Designer** | npj Heritage Science 2026 | Artistic OBI character generation | [Paper](https://www.nature.com/articles/s40494-026-02417-7) |
-| 2026 | **Specializing Large Models for OBS Interpretation via Component-Grounded Multimodal Knowledge Augmentation** | ACL 2026 Long Paper | Knowledge-augmented interpretation | [Paper](https://aclanthology.org/2026.acl-long.1626/), [arXiv](https://arxiv.org/abs/2604.06711) |
+| 2026 | **Specializing Large Models for OBS Interpretation via Component-Grounded Multimodal Knowledge Augmentation** | ACL 2026 Long Paper | Knowledge-augmented interpretation | [Paper](https://aclanthology.org/2026.acl-long.1626/), [arXiv](https://arxiv.org/abs/2604.06711), [Code](https://github.com/6zjn6/OBS-expert), [OB-Radix (registration required)](https://huggingface.co/datasets/6zjn6/OB-Radix) |
 | 2026 | **Decoding Ancient Oracle Bone Script via Generative Dictionary Retrieval** | arXiv 2026 | Dictionary retrieval | [arXiv](https://arxiv.org/abs/2604.09668) |
 | 2025 | **OracleFusion** | ICCV 2025 | Structurally constrained semantic typography | [Paper](https://openaccess.thecvf.com/content/ICCV2025/html/Li_OracleFusion_Assisting_the_Decipherment_of_Oracle_Bone_Script_with_Structurally_ICCV_2025_paper.html), [arXiv](https://arxiv.org/abs/2506.21101), [Code](https://github.com/lcs0215/OracleFusion) |
 | 2025 | **V-Oracle** | ACL 2025 | Progressive VQA-style reasoning | [Paper](https://aclanthology.org/2025.acl-long.986/) |
@@ -105,12 +106,17 @@ This section lists representative recent oracle bone inscription work from all g
 | **HUST-OBC** | Recognition + decipherment | 140,053 images; deciphered and undeciphered character categories | [Paper](https://www.nature.com/articles/s41597-024-03807-x), [Code](https://github.com/Pengjie-W/HUST-OBC), [Data](https://figshare.com/s/8a9c0420312d94fc01e3) |
 | **EVOBC** | Character evolution | Multi-period evolution data across OBC, BI, SS, SAC, WSC, CS | [Paper](https://arxiv.org/abs/2401.12467), [Code](https://github.com/RomanticGodVAN/character-Evolution-Dataset), [Data](https://figshare.com/s/ce2cf55b35a2f8ecc4c6) |
 | **OBIMD** | Contextual interpretation | 10,077 OBI images; 93,652 annotated characters; sentence-level readings | [Paper](https://www.nature.com/articles/s41597-026-06967-0), [Code](https://github.com/libang1991/OBIMD), [HF](https://huggingface.co/datasets/KLOBIP/OBIMD) |
+| **OBIMD audit and concordance** | Annotation review | Independent patch with 199 proposed corrections and an index of 17,289 catalogue entries | [Data and patch](https://zenodo.org/records/24791761) |
+| **Weather divination audit** | Character alignment | Edition comparisons and review tables for OBIMD readings, including 22 case reviews | [Data](https://zenodo.org/records/24789427) |
+| **RadEvo-OBS** | Character structure and evolution | Radical knowledge base, alignments across scripts and synthetic glyphs | [Data and code](https://github.com/dhwang1983/RadEvo-OBS) |
+| **OBCParsing Bench** | Document parsing | Nine annotated pages with region labels, reference predictions and evaluation scripts | [Data and evaluator](https://github.com/Hegburger/OBCParsing_bench) |
+| **Manuscript Reconstruction Bench** | Fragment rejoining | Includes oracle bone tasks and practice images. Official scoring keys are withheld. | [Tasks](https://github.com/Han-1413141/manuscript-reconstruction-bench), [Practice images](https://github.com/Han-1413141/manuscript-reconstruction-bench/releases/tag/v1.0.0) |
 | **OracleMind: Cross-artifact five-candidate oracle-bone glyph retrieval benchmark** | Five-candidate glyph retrieval | 2,887 training and 1,212 validation episodes derived from OBIMD, split by record and target class | [Data (CC BY 4.0)](https://zenodo.org/records/24331801) |
 | **OracleMind: Held-out oracle-bone reading prediction with masked inscription context** | Six-candidate reading prediction | 97 training and 84 validation examples derived from OBIMD, with masked context and documented target readings | [Data (CC BY 4.0)](https://zenodo.org/records/24335496) |
 | **OBI-Bench** | LMM benchmark | Five OBI processing tasks; 5,523 images | [OpenReview](https://openreview.net/forum?id=hL5jone2Oh), [Code](https://github.com/zijianchen98/OBI-Bench) |
 | **PictOBI-20k** | Visual decipherment | 20k OBC-object image pairs; 15k+ multi-choice questions | [IEEE](https://ieeexplore.ieee.org/document/11462601), [arXiv](https://arxiv.org/abs/2509.05773), [Code](https://github.com/OBI-Future/PictOBI-20k) |
 | **Chronicles-OCR** | Cross-temporal OCR | 2,800 balanced images across the Seven Chinese Scripts, including oracle bone script | [arXiv](https://arxiv.org/abs/2605.11960), [Code](https://github.com/VirtualLUOUCAS/Chronicles-OCR), [HF](https://huggingface.co/datasets/VirtualLUO/Chronicles-OCR), [ScienceDB record](https://doi.org/10.57760/sciencedb.01dyz) |
-| **S-OBI** | Sentence-level OBI understanding | 95 standardized sentence-level OBI instances and 695 QA pairs for semantic matching, slot extraction, and contextual reasoning | [Paper](https://link.springer.com/chapter/10.1007/978-981-92-7201-3_18), [arXiv](https://arxiv.org/abs/2606.31169) |
+| **S-OBI** | Sentence-level OBI understanding | 95 standardized sentence-level OBI instances and 695 QA pairs for semantic matching, slot extraction, and contextual reasoning | [Paper](https://link.springer.com/chapter/10.1007/978-981-92-7201-3_18), [arXiv](https://arxiv.org/abs/2606.31169), [Eval code](https://github.com/OBI-Future/S-OBI), [Data v1.0.0](https://github.com/OBI-Future/S-OBI/releases/tag/v1.0.0) |
 | **Structure–semantic Dual-Alignment Benchmark** | LLM evaluation | Structure and semantic alignment benchmarking for ancient OBI understanding | [Paper](https://www.nature.com/articles/s40494-026-02770-7) |
 | **OBB Benchmark** | Evidence-grounded OBS understanding | Benchmark and OBS-PRTF framework for evidence-grounded oracle bone script understanding | [Paper](https://doi.org/10.1007/978-981-92-3510-0_20) |
 | **Parametric OBS SVG Resource** | Parametric representation | Dataset, adaptive arc segmentation, and SVG resources for oracle bone script | [Paper](https://doi.org/10.1038/s40494-026-02995-6), [Preprint](https://doi.org/10.21203/rs.3.rs-10028068/v1) |
@@ -140,12 +146,31 @@ This README highlights representative works. For a broader task-oriented bibliog
 | 小学堂 (Xiao Xue Tang) | [Website](https://xiaoxue.iis.sinica.edu.tw/) |
 | 国学大师 (Guo Xue Da Shi) | [Website](https://www.guoxuedashi.com/) |
 | 缀玉联珠 (Zhui Yu Lian Zhu) | [Website](https://www.fdgwz.org.cn/ZhuiHeLab/Home) |
+| 四方会同 (Fudan University Oracle Bone Catalogue Concordance) | [Database](https://www.fdgwz.org.cn/ZhuLuLab/Home) |
 | Yin Xu OBI Database | [Database](https://obid.ancientbooks.cn/) |
 | OBI AI Collaborative Platform | [Website](https://www.jgwlbq.org.cn/home) |
 | Multi-function Chinese Character Database | [Database](https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/) |
 | Chinese Etymology | [Website](https://hanziyuan.net) |
 | Omniglot: Oracle Bone Script | [Website](https://www.omniglot.com/chinese/jiaguwen.htm) |
 | HANING 甲骨文资料库 (HANING Oracle Archive & MCP) | [Website](https://oracle.haning.me/) · [GitHub / MCP](https://github.com/Oxforce/haning-oracle-mcp) |
+| 甲骨文网络 (Oracle Bone Network) | [Website](https://yyx2626.github.io/oracle_bone_network/) · [Code](https://github.com/Yyx2626/oracle_bone_network) |
+| 汉火识字 (Hanfire Shizi) | [Website](https://xing.hanhuo.org/) · [Code](https://github.com/hanhuo-org/shizi) |
+| 識印 (Glyph Atlas) | [Website](https://inkstain258.github.io/glyph-atlas/) · [Code](https://github.com/InkStain258/glyph-atlas) |
+| 汉字字形库 (Hanzi Glyphs) | [Website](https://zhouyongh.github.io/hanzi-glyphs/viewer/index.html) · [Code](https://github.com/zhouyongh/hanzi-glyphs) |
+| 一个字的一生 (The Life of a Character) | [Website](https://ivan666jjj.github.io/yigezi/) · [Code](https://github.com/Ivan666jjj/yigezi) |
+| 字在 (Oracle Bone Academy) | [Website](https://asherethan.github.io/oracle-bone-academy/) · [Code](https://github.com/AsherEthan/oracle-bone-academy) |
+
+### Research Tools
+
+| Tool | Use | Link |
+| :--- | :--- | :--- |
+| GRMT | Reconstruct reading order and annotate sentence groups in rubbings | [Code](https://github.com/ghost0hand/oracle-bone-reading-order) |
+| Jiagu Lab | Compare glyphs and inspect inscription contexts locally. Some source images must be supplied separately. | [Code](https://github.com/xukawy1/jiagu-lab) |
+| From Strokes to Components | Decompose characters into components using generated masks. Source images are not included. | [Code](https://github.com/2508707273/from-strokes-to-components-release) |
+| OracleGraphMamba | Construct stroke graphs and generate modern character forms from skeletons | [Code](https://github.com/onejie6/Oracle-Graphmamba) |
+| Circle Stroke | Convert character skeletons to graphs and compare adjacency matrices | [Code and data](https://zenodo.org/records/24129383) |
+| obprov | Check for shared artifacts across HUST-OBC and EVOBC dataset splits | [Code](https://github.com/Thanh-Van-2001/oracle-bone-provenance) |
+| Collection Boundaries | Evaluate retrieval across collections using HUST-OBC and EVOBC features | [OSF reproduction files](https://osf.io/w7x3d/) |
 
 ### Museum Collections
 
@@ -161,6 +186,7 @@ This README highlights representative works. For a broader task-oriented bibliog
 | 浙江省博物馆 | [Collection](https://www.zhejiangmuseum.com/cn/#/Collection/ExcellentCollection) |
 | 中国国家博物馆 | [Collection](https://www.chnmuseum.cn/zp/zpml/201812/t20181218_26025.shtml) |
 | 重庆中国三峡博物馆 | [Collection](https://www.3gmuseum.cn/#/collectorsEdition/disclosure?recNo=4028808a5e3b12de015e3b2c79340003&acTiveNo=4028808a5e3b2c79340003) |
+| British Library · Couling–Chalfant collection (3D models) | Or 7694 / [1580](https://doi.org/10.23636/1118) · [1595](https://doi.org/10.23636/1116) · [1655 + 1672](https://doi.org/10.23636/1128) · [1988](https://doi.org/10.23636/1123) ([Part 1](https://doi.org/10.23636/1120), [Part 2](https://doi.org/10.23636/1122)) |
 
 ## Our Projects
 
