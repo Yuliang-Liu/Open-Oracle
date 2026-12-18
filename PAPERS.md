@@ -1,6 +1,6 @@
 # Open-Oracle Paper Index
 
-> Last updated: 2026-12-11. This file is a task-oriented bibliography for AI-assisted oracle bone inscription (OBI) and oracle bone script (OBS) processing. Rows are ordered by first public year within each section when a year is available. Review coverage and pending candidates are recorded in the [weekly log](maintenance/weekly/2026-12-11.md). PRs are welcome.
+> Last updated: 2026-12-18. This file is a task-oriented bibliography for AI-assisted oracle bone inscription (OBI) and oracle bone script (OBS) processing. Rows are ordered by first public year within each section when a year is available. Review coverage and pending candidates are recorded in the [weekly log](maintenance/weekly/2026-12-18.md). PRs are welcome.
 
 ## Contents
 
@@ -53,7 +53,7 @@
 | An Open Benchmark for Oracle Bone Rubbing Image Retrieval | npj Heritage Science 2025 | Homologous rubbing retrieval benchmark | [Paper](https://www.nature.com/articles/s40494-025-01859-9) |
 | Deep Rejoining Model and Dataset of Oracle Bone Fragment Images | npj Heritage Science 2025 | Fragment-image rejoining dataset | [Paper](https://www.nature.com/articles/s40494-025-01651-9) |
 | A Multi-modal Dataset and Method for Bone-level Association Prediction in Oracle Bone Inscriptions | npj Heritage Science 2026 | Bone-level association prediction | [Paper](https://www.nature.com/articles/s40494-025-02282-w) |
-| Chronicles-OCR: A Cross-Temporal Perception Benchmark for the Evolutionary Trajectory of Chinese Characters | arXiv 2026 | Seven-script cross-temporal VLLM OCR benchmark with 2,800 images | [arXiv](https://arxiv.org/abs/2605.11960), [Code](https://github.com/VirtualLUOUCAS/Chronicles-OCR), [HF](https://huggingface.co/datasets/VirtualLUO/Chronicles-OCR) |
+| Chronicles-OCR: A Cross-Temporal Perception Benchmark for the Evolutionary Trajectory of Chinese Characters | arXiv 2026 | Seven-script cross-temporal VLLM OCR benchmark with 2,800 images | [arXiv](https://arxiv.org/abs/2605.11960), [Code](https://github.com/VirtualLUOUCAS/Chronicles-OCR), [HF](https://huggingface.co/datasets/VirtualLUO/Chronicles-OCR), [ScienceDB record](https://doi.org/10.57760/sciencedb.01dyz) |
 | Beyond Single Character: Evaluating MLLMs for Sentence-Level Oracle Bone Inscription Understanding | ICIG 2026 (online 2026; proceedings 2027) | S-OBI sentence-level benchmark with semantic matching, slot extraction, and contextual reasoning | [Paper](https://link.springer.com/chapter/10.1007/978-981-92-7201-3_18), [arXiv](https://arxiv.org/abs/2606.31169) |
 | Structure–semantic dual-alignment benchmarking of large language model capability on ancient oracle bone inscriptions | npj Heritage Science 2026 | Structure and semantic alignment benchmark for LLMs on ancient OBI | [Paper](https://www.nature.com/articles/s40494-026-02770-7) |
 | Evidence-Grounded Oracle Bone Script Understanding: OBB Benchmark and OBS-PRTF Framework | LNCS 2026 | OBB benchmark and evidence-grounded OBS understanding framework | [Paper](https://doi.org/10.1007/978-981-92-3510-0_20) |
@@ -85,6 +85,9 @@
 | Human--Computer Collaborative Approach to the Decipherment of Oracle Bone Inscriptions with Generative Adversarial Networks | npj Heritage Science 2026 | Image-to-image translation and human-computer collaboration | [Paper](https://www.nature.com/articles/s40494-026-02509-4) |
 | A Multi-task Multimodal Reasoning Framework for Oracle Bone Character Interpretation | Scientia Sinica Informationis 2026 | Semantic interpretation and multi-task reasoning | [Paper](https://doi.org/10.1360/SSI-2025-0551) |
 | Deciphering Oracle Bone Characters: Pictographic Captioning and Reasoning for Morphological Recognition | Information Processing & Management 2026 | Pictographic captioning and LMM reasoning | [Paper](https://www.sciencedirect.com/science/article/pii/S0306457326002396) |
+| Applying Word Embedding Models to Oracle Bone Inscriptions: A Quantitative Exploratory Study of Semantic Networks and Shang Social Structure | Journal of Machine Intelligence and Data Science 2026 | Explores associations among ten core characters in a selected corpus of 30 divination inscriptions using Word2Vec | [Paper](https://jmids.avestia.com/2026/010.html) |
+| ACSE: An Ancient Character Semantic-Aware Embedding for Large Language Models | Findings of ACL 2026 | Combines glyph and lexical embeddings for language models working with pre-Qin inscriptions and excavated texts | [Paper](https://aclanthology.org/2026.findings-acl.437/) |
+| Evidence-grounded computational decipherment of undeciphered oracle bone characters with a training-free multi-evidence framework | npj Heritage Science 2026 (advance online) | Ranks possible readings of undeciphered glyphs and tests which evidence channels remain informative without knowing the answer | [Paper](https://www.nature.com/articles/s40494-026-03164-5) |
 
 ## Multimodal Reasoning and Agent Systems
 
@@ -153,6 +156,8 @@
 | Detecting Unknown and Classifying Known Oracle Bone Characters via Novel Data Augmentation | npj Heritage Science 2026 | Open-world recognition with OOD detection | [Paper](https://www.nature.com/articles/s40494-026-02678-2) |
 | Recognizing ancient Chinese handwriting of limited samples and tiny variations by data augmentation and contrastive learning | Multimedia Systems 2026 | Few-shot recognition on CCED and Oracle-241 using augmentation, contrastive learning, and local and global features | [Paper](https://link.springer.com/article/10.1007/s00530-026-02799-5) |
 | Target-source exposure improves oracle bone character recognition under matched training budgets | OSF manuscript 2026 | Tests how replacing training examples with target-source examples changes closed-set recognition on HUST-OBC and EVOBC at a fixed training budget | [Revised manuscript and materials](https://osf.io/4x7gq/) |
+| Oracle Bone Script Recognition with Efficient Topo-Swin Transformer | BMVC 2026 | Tests adaptive attention windows and structural prototypes on HUST-OBC | [Paper](https://bmvc2026.bmva.org/proceedings/papers/paper_00832/) |
+| DDCL-Net: Fine-Grained Oracle Bone Script Classification for Embodied Assistive Perception | Data Intelligence 2026 | Combines spatial and frequency features for fine-grained classification on a balanced 300-class image set | [Paper](https://www.sciengine.com/doi/pdf/4BD27B2982554321AC3441466027688D) |
 
 ## Detection and Segmentation
 
@@ -189,6 +194,7 @@
 | Ancient Oracle Bone Inscription Detection and Translation Based on Depthwise-Conv Dual-Cascade Attention YOLOv12 | Array 2026 | YOLOv12-based oracle bone inscription detection and translation | [Paper](https://doi.org/10.1016/j.array.2026.101009) |
 | A fine-grained bidirectional multi-scale network for extreme-aspect-ratio bamboo slip character detection | Discover Artificial Intelligence 2026 | FBMS-YOLO; bamboo-slip detection with validation-set evaluation on OBI after retraining | [Paper](https://link.springer.com/article/10.1007/s44163-026-01976-9) |
 | FADWConv: Frequency-Aware Dual-Gated Wavelet Convolution for Oracle Bone Inscription Detection | Research Square preprint 2026 | Uses gated wavelet subbands to detect character boxes in OBCD and OBIMD rubbings | [Preprint](https://www.researchsquare.com/article/rs-11845212/v1), [Code](https://github.com/wuliang1128/FADWConv) |
+| Interactive Cross-Period Component Annotation for Oracle Bone Characters | IEVC 2026 | Evaluates an interface for comparing periods and annotating character components and their meanings | [Paper](https://ieeexplore.ieee.org/abstract/document/11508295) |
 
 ## Retrieval and Matching
 
@@ -242,6 +248,9 @@
 | MSR-Net: a Multi-scale Skeleton Restoration Network for Oracle Bone Inscription Rubbing Denoising | npj Heritage Science 2026 | Multi-scale skeleton restoration for OBI rubbing denoising | [Paper](https://www.nature.com/articles/s40494-026-02719-w) |
 | Denoising of Oracle Bone Rubbing Images via a Residual Network Based on Base-Residual Decomposition | npj Heritage Science 2026 | Base-residual decomposition and residual learning for rubbing-image denoising | [Paper](https://doi.org/10.1038/s40494-026-02970-1) |
 | Topology-Guided Diffusion Model for Ancient Chinese Character Glyph Restoration | ICIG 2026 (online 2026; proceedings 2027) | Completes stroke skeletons to guide diffusion restoration of single-character images on OBI and ARMCD | [Paper](https://link.springer.com/chapter/10.1007/978-981-92-7198-6_46) |
+| A Three-Stage Generative Adversarial Image Inpainting Framework for Broken-Stroke Restoration in Historical Rubbings: A Case Study on Oracle Bone Rubbings | Applied Sciences 2026 | Evaluates broken-stroke inpainting using masks applied after the source rubbing images were split | [Paper](https://www.mdpi.com/2076-3417/16/9/4306) |
+| Topo-Diff: a topology-guided diffusion model for oracle bone script transformation | Journal of Shenzhen University Science and Engineering 2026 | Uses topology to condition diffusion from oracle glyphs to standard modern character forms | [Paper](https://journal.szu.edu.cn/Upload/html/202605/202605004/index.html) |
+| Lightweight Restoration of Oracle Bone Rubbing Images | IEEE Access 2026 | Combines super-resolution with connected-component filtering on degraded character crops | [Paper](https://ieeexplore.ieee.org/abstract/document/11745961) |
 
 ## Broader Ancient Script and Character Evolution
 
@@ -254,10 +263,11 @@
 | Bridging Vision, Language, and Mathematics: Pictographic Character Reconstruction with Bézier Curves | arXiv 2025 | Geometric reconstruction with Bézier curves | [arXiv](https://arxiv.org/abs/2511.00076) |
 | Enhancing Multimodal Large Language Models for Ancient Chinese Character Evolution Analysis via Glyph-Driven Fine-Tuning | ACL 2026 Long Paper | Glyph-driven MLLM fine-tuning | [Paper](https://aclanthology.org/2026.acl-long.1043/), [arXiv](https://arxiv.org/abs/2604.11299) |
 | From Edges to Meaning: Semantic Line Sketches as a Cognitive Scaffold for Ancient Pictograph Invention | arXiv 2026 | Cognitive scaffold for pictograph invention | [arXiv](https://arxiv.org/abs/2604.12865) |
-| Chronicles-OCR: A Cross-Temporal Perception Benchmark for the Evolutionary Trajectory of Chinese Characters | arXiv 2026 | Cross-temporal VLLM OCR benchmark across seven Chinese scripts | [arXiv](https://arxiv.org/abs/2605.11960), [Code](https://github.com/VirtualLUOUCAS/Chronicles-OCR), [HF](https://huggingface.co/datasets/VirtualLUO/Chronicles-OCR) |
+| Chronicles-OCR: A Cross-Temporal Perception Benchmark for the Evolutionary Trajectory of Chinese Characters | arXiv 2026 | Cross-temporal VLLM OCR benchmark across seven Chinese scripts | [arXiv](https://arxiv.org/abs/2605.11960), [Code](https://github.com/VirtualLUOUCAS/Chronicles-OCR), [HF](https://huggingface.co/datasets/VirtualLUO/Chronicles-OCR), [ScienceDB record](https://doi.org/10.57760/sciencedb.01dyz) |
 | Computational heritage of ancient chinese bamboo and wooden slips from preservation to intelligent interpretation | npj Heritage Science 2026 (advance online) | Reviews character recognition, fragment rejoining and text reconstruction for bamboo and wooden slips, including how to track the source of restored readings | [Paper](https://www.nature.com/articles/s40494-026-03125-y) |
 | Does Glyph Form Date Chinese Bronze Inscriptions? Controlling for Lexicon and Medium | arXiv 2026 | Tests whether bronze glyph images improve vessel dating after controlling for character identity, image proportions and rubbing versus tracing | [arXiv](https://arxiv.org/abs/2612.09105) |
 | Reference-guided restoration of Qin-dynasty bamboo-slip characters using a dual-encoder U-Net | npj Heritage Science 2026 (advance online) | Restores damaged Qin bamboo-slip characters using a reference of the same character and expert-drawn reconstruction targets | [Paper](https://www.nature.com/articles/s40494-026-03158-3), [Split manifests](https://static-content.springer.com/esm/art%3A10.1038%2Fs40494-026-03158-3/MediaObjects/40494_2026_3158_MOESM1_ESM.pdf) |
+| Visual inference and systematic misrecognition of isolated early Chinese graphs by non-specialists | npj Heritage Science 2026 (advance online) | Compares non-specialist readings and image encoders on 55 bronze-inscription and five oracle-bone graphs | [Paper](https://www.nature.com/articles/s40494-026-03166-3), [Analysis files](https://static-content.springer.com/esm/art%3A10.1038%2Fs40494-026-03166-3/MediaObjects/40494_2026_3166_MOESM2_ESM.zip) |
 
 ---
 

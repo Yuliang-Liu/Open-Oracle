@@ -11,7 +11,7 @@ With the support of big data and AI, oracle bone script research has entered a n
 <h5 align="center">Please give us a star ⭐ for the latest updates.</h5>
 
 <p align="center">
-  <b>Last updated:</b> <a href="maintenance/weekly/2026-12-11.md">2026-12-11</a><br>
+  <b>Last updated:</b> <a href="maintenance/weekly/2026-12-18.md">2026-12-18</a><br>
   <a href="PAPERS.md"><b>Comprehensive paper index</b></a>
 </p>
 
@@ -33,6 +33,7 @@ This section lists representative recent oracle bone inscription work from all g
 
 | Year | Project or Paper | Venue and Status | Category | Links |
 | :---: | :--- | :---: | :--- | :--- |
+| 2026 | **Evidence-grounded computational decipherment of undeciphered oracle bone characters with a training-free multi-evidence framework** | npj Heritage Science 2026 (advance online) | Ranks candidate readings for expert review | [Paper](https://www.nature.com/articles/s40494-026-03164-5) |
 | 2026 | **OBI-GCoT and OBIVR** | arXiv 2026 (AAAI 2027 acceptance reported by authors) | Grounded reasoning for inscription interpretation | [arXiv](https://arxiv.org/abs/2612.07018), [Project (release pending)](https://github.com/OBI-Future/OBI-GCoT) |
 | 2026 | **FADWConv** | Research Square preprint 2026 | Character detection on oracle bone rubbings | [Preprint](https://www.researchsquare.com/article/rs-11845212/v1), [Code](https://github.com/wuliang1128/FADWConv) |
 | 2026 | **Recognizing ancient Chinese handwriting of limited samples and tiny variations by data augmentation and contrastive learning** | Multimedia Systems 2026 | Few-shot recognition on CCED and Oracle-241 | [Paper](https://link.springer.com/article/10.1007/s00530-026-02799-5) |
@@ -66,7 +67,7 @@ This section lists representative recent oracle bone inscription work from all g
 | 2026 | **Oracle Bone Inscriptions Information Processing: A Comprehensive Survey** | npj Heritage Science 2026 | Survey and resources | [Paper](https://www.nature.com/articles/s40494-026-02511-w), [Repo](https://github.com/OBI-Future/OBI-Survey) |
 | 2026 | **OBIMD: A Multi-modal Dataset for Contextual Interpretation of Oracle Bone Inscriptions** | Scientific Data 2026 | Multimodal dataset | [Paper](https://www.nature.com/articles/s41597-026-06967-0), [arXiv](https://arxiv.org/abs/2407.03900), [Code](https://github.com/libang1991/OBIMD), [HF](https://huggingface.co/datasets/KLOBIP/OBIMD) |
 | 2026 | **PictOBI-20k** | ICASSP 2026 | Visual decipherment benchmark | [IEEE](https://ieeexplore.ieee.org/document/11462601), [arXiv](https://arxiv.org/abs/2509.05773), [Code](https://github.com/OBI-Future/PictOBI-20k) |
-| 2026 | **Chronicles-OCR** | arXiv 2026 | Cross-temporal OCR benchmark | [arXiv](https://arxiv.org/abs/2605.11960), [Code](https://github.com/VirtualLUOUCAS/Chronicles-OCR), [HF](https://huggingface.co/datasets/VirtualLUO/Chronicles-OCR) |
+| 2026 | **Chronicles-OCR** | arXiv 2026 | Cross-temporal OCR benchmark | [arXiv](https://arxiv.org/abs/2605.11960), [Code](https://github.com/VirtualLUOUCAS/Chronicles-OCR), [HF](https://huggingface.co/datasets/VirtualLUO/Chronicles-OCR), [ScienceDB record](https://doi.org/10.57760/sciencedb.01dyz) |
 | 2026 | **Beyond Single Character: Evaluating MLLMs for Sentence-Level Oracle Bone Inscription Understanding** | ICIG 2026 (online 2026; proceedings 2027) | Sentence-level OBI benchmark | [Paper](https://link.springer.com/chapter/10.1007/978-981-92-7201-3_18), [arXiv](https://arxiv.org/abs/2606.31169) |
 | 2026 | **Enhancing Oracle Bone Inscription Recognition via Multi-Scale Layer Attention** | Information Sciences (online 2026; issue 2027) | Recognition | [Paper](https://doi.org/10.1016/j.ins.2026.124083), [arXiv](https://arxiv.org/abs/2607.00057) |
 | 2026 | **OracleAnalyser** | ICME 2026 | MLLM-based oracle-bone analysis | [Paper](https://ieeexplore.ieee.org/abstract/document/11790831), [arXiv](https://arxiv.org/abs/2606.25906) |
@@ -108,7 +109,7 @@ This section lists representative recent oracle bone inscription work from all g
 | **OracleMind: Held-out oracle-bone reading prediction with masked inscription context** | Six-candidate reading prediction | 97 training and 84 validation examples derived from OBIMD, with masked context and documented target readings | [Data (CC BY 4.0)](https://zenodo.org/records/24335496) |
 | **OBI-Bench** | LMM benchmark | Five OBI processing tasks; 5,523 images | [OpenReview](https://openreview.net/forum?id=hL5jone2Oh), [Code](https://github.com/zijianchen98/OBI-Bench) |
 | **PictOBI-20k** | Visual decipherment | 20k OBC-object image pairs; 15k+ multi-choice questions | [IEEE](https://ieeexplore.ieee.org/document/11462601), [arXiv](https://arxiv.org/abs/2509.05773), [Code](https://github.com/OBI-Future/PictOBI-20k) |
-| **Chronicles-OCR** | Cross-temporal OCR | 2,800 balanced images across the Seven Chinese Scripts, including oracle bone script | [arXiv](https://arxiv.org/abs/2605.11960), [Code](https://github.com/VirtualLUOUCAS/Chronicles-OCR), [HF](https://huggingface.co/datasets/VirtualLUO/Chronicles-OCR) |
+| **Chronicles-OCR** | Cross-temporal OCR | 2,800 balanced images across the Seven Chinese Scripts, including oracle bone script | [arXiv](https://arxiv.org/abs/2605.11960), [Code](https://github.com/VirtualLUOUCAS/Chronicles-OCR), [HF](https://huggingface.co/datasets/VirtualLUO/Chronicles-OCR), [ScienceDB record](https://doi.org/10.57760/sciencedb.01dyz) |
 | **S-OBI** | Sentence-level OBI understanding | 95 standardized sentence-level OBI instances and 695 QA pairs for semantic matching, slot extraction, and contextual reasoning | [Paper](https://link.springer.com/chapter/10.1007/978-981-92-7201-3_18), [arXiv](https://arxiv.org/abs/2606.31169) |
 | **Structure–semantic Dual-Alignment Benchmark** | LLM evaluation | Structure and semantic alignment benchmarking for ancient OBI understanding | [Paper](https://www.nature.com/articles/s40494-026-02770-7) |
 | **OBB Benchmark** | Evidence-grounded OBS understanding | Benchmark and OBS-PRTF framework for evidence-grounded oracle bone script understanding | [Paper](https://doi.org/10.1007/978-981-92-3510-0_20) |
